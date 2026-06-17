@@ -1,0 +1,3752 @@
+{
+  "login": "Литвинец Илья (fba50eea-3085-4058-9635-919e4e6c5e09)",
+  "graphState": [
+    {
+      "id": "8c812170-c620-4572-90bd-e327f9966558",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Обучающая выборка"
+        }
+      },
+      "edges": [
+        "aa7970fd-ad17-42ff-b949-8a6d38b99edb",
+        "b4de42fa-626f-4f49-8105-354c5ed1e3b7",
+        "44431c73-3073-48a6-9a12-8e25a7e44bf9"
+      ],
+      "children": [],
+      "parents": [
+        "8c83f76f-33c4-4b57-9aae-8a583fffce36"
+      ]
+    },
+    {
+      "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Тестовая выборка"
+        }
+      },
+      "edges": [
+        "268854b2-7cfa-495a-a9fb-1fdc546ad81e",
+        "46b20ac1-67ba-495e-abc6-41db38ea2031"
+      ],
+      "children": [],
+      "parents": [
+        "8c83f76f-33c4-4b57-9aae-8a583fffce36"
+      ]
+    },
+    {
+      "id": "d4ff563d-00ee-48f7-8a97-f3b78980622d",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Вектор признаков"
+        }
+      },
+      "edges": [
+        "b4de42fa-626f-4f49-8105-354c5ed1e3b7"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "8fcbd51e-3be9-41df-9b83-d2c65c06d291",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Метка"
+        }
+      },
+      "edges": [
+        "44431c73-3073-48a6-9a12-8e25a7e44bf9"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Классификация"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [
+        "70af09a1-fc21-43ac-bd8e-3e0f443d73f1"
+      ]
+    },
+    {
+      "id": "91add943-2faf-40cd-9258-a3740e961919",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Регрессия"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [
+        "70af09a1-fc21-43ac-bd8e-3e0f443d73f1"
+      ]
+    },
+    {
+      "id": "aa212b8b-ee02-4b65-a35a-7c35046cc3ea",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Функция потерь"
+        }
+      },
+      "edges": [
+        "7e517a5f-150b-4651-af68-20a8f2f91897"
+      ],
+      "children": [],
+      "parents": [
+        "70af09a1-fc21-43ac-bd8e-3e0f443d73f1"
+      ]
+    },
+    {
+      "id": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Гиперпараметры"
+        }
+      },
+      "edges": [
+        "bcbc8331-4964-4581-ab7d-ab7087b55a5e"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Метрики качества"
+        }
+      },
+      "edges": [
+        "46b20ac1-67ba-495e-abc6-41db38ea2031",
+        "6d69ee26-df6d-4e8c-9db4-c1d2afdb7e97"
+      ],
+      "children": [],
+      "parents": [
+        "de97072d-5692-4ba3-ba41-c933bf44342c"
+      ]
+    },
+    {
+      "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Регуляризация"
+        }
+      },
+      "edges": [
+        "43fab655-0ae9-4f85-bdcd-9b731cb32f17"
+      ],
+      "children": [],
+      "parents": [
+        "de97072d-5692-4ba3-ba41-c933bf44342c"
+      ]
+    },
+    {
+      "id": "8c83f76f-33c4-4b57-9aae-8a583fffce36",
+      "type": "metavertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Обучение с учителем"
+        }
+      },
+      "edges": [
+        "aa7970fd-ad17-42ff-b949-8a6d38b99edb",
+        "268854b2-7cfa-495a-a9fb-1fdc546ad81e",
+        "2a48caaa-0d19-44aa-84b5-6ec2edfd5064"
+      ],
+      "children": [
+        "8c812170-c620-4572-90bd-e327f9966558",
+        "6aff7e18-af40-47ff-a429-39bde3093d0b"
+      ],
+      "parents": []
+    },
+    {
+      "id": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1",
+      "type": "metavertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Алгоритм обучения"
+        }
+      },
+      "edges": [
+        "2a48caaa-0d19-44aa-84b5-6ec2edfd5064",
+        "7e517a5f-150b-4651-af68-20a8f2f91897",
+        "bcbc8331-4964-4581-ab7d-ab7087b55a5e"
+      ],
+      "children": [
+        "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+        "91add943-2faf-40cd-9258-a3740e961919",
+        "aa212b8b-ee02-4b65-a35a-7c35046cc3ea"
+      ],
+      "parents": []
+    },
+    {
+      "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "использует"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36",
+      "target": "8c812170-c620-4572-90bd-e327f9966558",
+      "directed": false
+    },
+    {
+      "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "оценивается на"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36",
+      "target": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+      "directed": false
+    },
+    {
+      "id": "2a48caaa-0d19-44aa-84b5-6ec2edfd5064",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "применяет"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36",
+      "target": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1",
+      "directed": false
+    },
+    {
+      "id": "b4de42fa-626f-4f49-8105-354c5ed1e3b7",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "содержит"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "8c812170-c620-4572-90bd-e327f9966558",
+      "target": "d4ff563d-00ee-48f7-8a97-f3b78980622d",
+      "directed": false
+    },
+    {
+      "id": "44431c73-3073-48a6-9a12-8e25a7e44bf9",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "содержит"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "8c812170-c620-4572-90bd-e327f9966558",
+      "target": "8fcbd51e-3be9-41df-9b83-d2c65c06d291",
+      "directed": false
+    },
+    {
+      "id": "7e517a5f-150b-4651-af68-20a8f2f91897",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "минимизирует"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1",
+      "target": "aa212b8b-ee02-4b65-a35a-7c35046cc3ea",
+      "directed": false
+    },
+    {
+      "id": "bcbc8331-4964-4581-ab7d-ab7087b55a5e",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "задаётся через"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1",
+      "target": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+      "directed": false
+    },
+    {
+      "id": "46b20ac1-67ba-495e-abc6-41db38ea2031",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "вычисляет"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+      "target": "132ec36f-346c-4689-a1c8-520015b63b7a",
+      "directed": false
+    },
+    {
+      "id": "de97072d-5692-4ba3-ba41-c933bf44342c",
+      "type": "metavertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Переобучение"
+        }
+      },
+      "edges": [
+        "6d69ee26-df6d-4e8c-9db4-c1d2afdb7e97",
+        "43fab655-0ae9-4f85-bdcd-9b731cb32f17"
+      ],
+      "children": [
+        "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "64d3e1e0-ebcd-4072-ab1f-445636477eaf"
+      ],
+      "parents": []
+    },
+    {
+      "id": "6d69ee26-df6d-4e8c-9db4-c1d2afdb7e97",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "выявляет"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "132ec36f-346c-4689-a1c8-520015b63b7a",
+      "target": "de97072d-5692-4ba3-ba41-c933bf44342c",
+      "directed": false
+    },
+    {
+      "id": "43fab655-0ae9-4f85-bdcd-9b731cb32f17",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "устраняется через"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "de97072d-5692-4ba3-ba41-c933bf44342c",
+      "target": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+      "directed": false
+    }
+  ],
+  "actionLog": [
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "login",
+        "label": "Имя пользователя"
+      },
+      "timestamp": 1781689781115
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "login",
+        "label": "Имя пользователя"
+      },
+      "timestamp": 1781689794497
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781689850437
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781689851189
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781689851584
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781689852841
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690010986
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690028950
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690028955
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690105533
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690134380
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Обучение с учителем"
+      },
+      "timestamp": 1781690134883
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Название"
+      },
+      "timestamp": 1781690135587
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Название",
+        "value": "Обучение с учителем"
+      },
+      "timestamp": 1781690142468
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "fc1fab95-15d9-47d0-8321-2d4b524e9497",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Обучение с учителем"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690143509
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "fc1fab95-15d9-47d0-8321-2d4b524e9497",
+        "position": {
+          "x": -5.997358545942404,
+          "y": -213.90578813861345
+        }
+      },
+      "timestamp": 1781690145455
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690148993
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": ""
+      },
+      "timestamp": 1781690150122
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690154217
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Обучающая выборка"
+      },
+      "timestamp": 1781690154528
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Обучающая выборк"
+      },
+      "timestamp": 1781690158776
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": ""
+      },
+      "timestamp": 1781690160457
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Обучение с учителем"
+      },
+      "timestamp": 1781690161080
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690161747
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690162338
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Обучающая выборка"
+      },
+      "timestamp": 1781690163315
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "49e5014f-4ce9-43d5-9a23-14f1284c177f",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Обучающая выборка"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690168681
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "49e5014f-4ce9-43d5-9a23-14f1284c177f",
+        "position": {
+          "x": 190.66503322781497,
+          "y": -131.93308316387495
+        }
+      },
+      "timestamp": 1781690170114
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Название"
+      },
+      "timestamp": 1781690174084
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Название",
+        "value": "Тестовая выборка"
+      },
+      "timestamp": 1781690174482
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690177768
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690178325
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Тестовая выборка"
+      },
+      "timestamp": 1781690179136
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "a1c3dbff-1773-4696-a417-cd143a818d70",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Тестовая выборка"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690180556
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a1c3dbff-1773-4696-a417-cd143a818d70",
+        "position": {
+          "x": -131.6971709188486,
+          "y": -190.89390159535435
+        }
+      },
+      "timestamp": 1781690181777
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "a1c3dbff-1773-4696-a417-cd143a818d70"
+      },
+      "timestamp": 1781690196071
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "a1c3dbff-1773-4696-a417-cd143a818d70"
+      },
+      "timestamp": 1781690196071
+    },
+    {
+      "name": "delete-element",
+      "payload": {
+        "id": "a1c3dbff-1773-4696-a417-cd143a818d70"
+      },
+      "timestamp": 1781690199075
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "fc1fab95-15d9-47d0-8321-2d4b524e9497"
+      },
+      "timestamp": 1781690199599
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "fc1fab95-15d9-47d0-8321-2d4b524e9497"
+      },
+      "timestamp": 1781690199600
+    },
+    {
+      "name": "delete-element",
+      "payload": {
+        "id": "fc1fab95-15d9-47d0-8321-2d4b524e9497"
+      },
+      "timestamp": 1781690200311
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": null
+      },
+      "timestamp": 1781690200838
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "49e5014f-4ce9-43d5-9a23-14f1284c177f"
+      },
+      "timestamp": 1781690201157
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "49e5014f-4ce9-43d5-9a23-14f1284c177f"
+      },
+      "timestamp": 1781690201157
+    },
+    {
+      "name": "delete-element",
+      "payload": {
+        "id": "49e5014f-4ce9-43d5-9a23-14f1284c177f"
+      },
+      "timestamp": 1781690201861
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690202504
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690207771
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Обучающая выборка"
+      },
+      "timestamp": 1781690208082
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Обучающая выборка"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690210937
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690214114
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690214482
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Тестовая выборка"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690215347
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690218793
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690219132
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Вектор признаков"
+      },
+      "timestamp": 1781690219553
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "d4ff563d-00ee-48f7-8a97-f3b78980622d",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Вектор признаков"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690220199
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690223143
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690223480
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Метка"
+      },
+      "timestamp": 1781690223810
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "8fcbd51e-3be9-41df-9b83-d2c65c06d291",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Метка"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690224429
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690227604
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690228237
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Классификация"
+      },
+      "timestamp": 1781690228542
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Классификация"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690229173
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690233543
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690233979
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Регрессия"
+      },
+      "timestamp": 1781690234300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Регрессия"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690235428
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690238403
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690238977
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Функция потерь"
+      },
+      "timestamp": 1781690239261
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "aa212b8b-ee02-4b65-a35a-7c35046cc3ea",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Функция потерь"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690239900
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690253258
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690253736
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Гиперпараметры"
+      },
+      "timestamp": 1781690253979
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690258245
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Гиперпараметры"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690258482
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690259747
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690260321
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Метрики качества"
+      },
+      "timestamp": 1781690260654
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Метрики качества"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690261802
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690266401
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690266776
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Регуляризация"
+      },
+      "timestamp": 1781690267084
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Регуляризация"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690267599
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690271963
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690274112
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "metavertex"
+      },
+      "timestamp": 1781690275628
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690283616
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Обучение с учителем"
+      },
+      "timestamp": 1781690285550
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Название"
+      },
+      "timestamp": 1781690288936
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "children": [
+            "8c812170-c620-4572-90bd-e327f9966558"
+          ]
+        }
+      },
+      "timestamp": 1781690302709
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "children": [
+            "8c812170-c620-4572-90bd-e327f9966558",
+            "6aff7e18-af40-47ff-a429-39bde3093d0b"
+          ]
+        }
+      },
+      "timestamp": 1781690306809
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "8c83f76f-33c4-4b57-9aae-8a583fffce36",
+        "type": "metavertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Обучение с учителем"
+          }
+        },
+        "children": [
+          "8c812170-c620-4572-90bd-e327f9966558",
+          "6aff7e18-af40-47ff-a429-39bde3093d0b"
+        ],
+        "parents": []
+      },
+      "timestamp": 1781690314316
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558"
+      },
+      "timestamp": 1781690320465
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558"
+      },
+      "timestamp": 1781690320465
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690331438
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690336210
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Алгоритм обучения"
+      },
+      "timestamp": 1781690336497
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690338704
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "metavertex"
+      },
+      "timestamp": 1781690339558
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "children": [
+            "a02888a6-0fea-44c4-b5f7-15f1cd5f4659"
+          ]
+        }
+      },
+      "timestamp": 1781690354135
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "children": [
+            "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+            "91add943-2faf-40cd-9258-a3740e961919"
+          ]
+        }
+      },
+      "timestamp": 1781690358441
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "children": [
+            "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+            "91add943-2faf-40cd-9258-a3740e961919",
+            "aa212b8b-ee02-4b65-a35a-7c35046cc3ea"
+          ]
+        }
+      },
+      "timestamp": 1781690373716
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1",
+        "type": "metavertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Алгоритм обучения"
+          }
+        },
+        "children": [
+          "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+          "91add943-2faf-40cd-9258-a3740e961919",
+          "aa212b8b-ee02-4b65-a35a-7c35046cc3ea"
+        ],
+        "parents": []
+      },
+      "timestamp": 1781690378720
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690387626
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690390508
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690391240
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690396936
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36"
+        }
+      },
+      "timestamp": 1781690402411
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690415257
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "использует"
+      },
+      "timestamp": 1781690415688
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690418742
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "8c812170-c620-4572-90bd-e327f9966558"
+        }
+      },
+      "timestamp": 1781690424233
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb",
+        "type": "edge",
+        "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36",
+        "target": "8c812170-c620-4572-90bd-e327f9966558",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "использует"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690432662
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 295.76119735435327,
+          "y": -398.1381784448963
+        }
+      },
+      "timestamp": 1781690434396
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 231.78937286430062,
+          "y": -351.15886983501395
+        }
+      },
+      "timestamp": 1781690435454
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 223.79289480304408,
+          "y": -338.164592985472
+        }
+      },
+      "timestamp": 1781690435804
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 208.79949843818804,
+          "y": -330.16811492421544
+        }
+      },
+      "timestamp": 1781690436204
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 189.80786304270362,
+          "y": -323.17119662061594
+        }
+      },
+      "timestamp": 1781690436905
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 252.77660583635574,
+          "y": -307.16063080438556
+        }
+      },
+      "timestamp": 1781690438930
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 251.7770460786987,
+          "y": -307.16063080438556
+        }
+      },
+      "timestamp": 1781690439127
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 295.60873444793816,
+          "y": 827.2974396046721
+        }
+      },
+      "timestamp": 1781690445331
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 267.62106123354016,
+          "y": 830.2961188776434
+        }
+      },
+      "timestamp": 1781690445777
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690453126
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690458607
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "оценивается на"
+      },
+      "timestamp": 1781690458891
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690465324
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690465329
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690466621
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690469391
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "8c83f76f-33c4-4b57-9aae-8a583fffce36"
+        }
+      },
+      "timestamp": 1781690473488
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690482832
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36"
+        }
+      },
+      "timestamp": 1781690487572
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690488235
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "6aff7e18-af40-47ff-a429-39bde3093d0b"
+        }
+      },
+      "timestamp": 1781690493527
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e",
+        "type": "edge",
+        "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36",
+        "target": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "оценивается на"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690497436
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e"
+      },
+      "timestamp": 1781690499654
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e"
+      },
+      "timestamp": 1781690499654
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e"
+      },
+      "timestamp": 1781690499881
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e"
+      },
+      "timestamp": 1781690499881
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e"
+      },
+      "timestamp": 1781690500072
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e"
+      },
+      "timestamp": 1781690500072
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 229.78673141024316,
+          "y": -346.1434613530114
+        }
+      },
+      "timestamp": 1781690501546
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 229.78673141024316,
+          "y": -353.1403796566109
+        }
+      },
+      "timestamp": 1781690501844
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 281.76736074715427,
+          "y": -444.11792729712164
+        }
+      },
+      "timestamp": 1781690503561
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 427.7030853650868,
+          "y": -467.10780172323433
+        }
+      },
+      "timestamp": 1781690504206
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 364.7308206326913,
+          "y": -498.09415421060356
+        }
+      },
+      "timestamp": 1781690505091
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 329.7462291146938,
+          "y": -476.10383954214797
+        }
+      },
+      "timestamp": 1781690507164
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": -60.08559831030772,
+          "y": -552.0527714303681
+        }
+      },
+      "timestamp": 1781690510459
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": -50.090000733736986,
+          "y": -528.0633372465985
+        }
+      },
+      "timestamp": 1781690511049
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 263.77176317058365,
+          "y": -612.0263568897925
+        }
+      },
+      "timestamp": 1781690512804
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 340.73786451017816,
+          "y": -534.060695792541
+        }
+      },
+      "timestamp": 1781690516952
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 340.73786451017816,
+          "y": -552.0527714303681
+        }
+      },
+      "timestamp": 1781690517594
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 339.7383047525211,
+          "y": -529.0628970042555
+        }
+      },
+      "timestamp": 1781690518032
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 378.7211353011469,
+          "y": -643.0127093771617
+        }
+      },
+      "timestamp": 1781690519097
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 387.7171731200606,
+          "y": -578.041325129452
+        }
+      },
+      "timestamp": 1781690519837
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 387.7171731200606,
+          "y": -564.047488522253
+        }
+      },
+      "timestamp": 1781690520125
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 385.7180536047464,
+          "y": -556.0510104609965
+        }
+      },
+      "timestamp": 1781690520403
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690523795
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690523795
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690525093
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690525093
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 378.7211353011469,
+          "y": -552.0527714303681
+        }
+      },
+      "timestamp": 1781690527187
+    },
+    {
+      "name": "zoom-graph",
+      "payload": {
+        "zoom": 0.9908319448927676
+      },
+      "timestamp": 1781690527819
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690534708
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Название"
+      },
+      "timestamp": 1781690535622
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690537686
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690538362
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690540581
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36"
+        }
+      },
+      "timestamp": 1781690544879
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690551566
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1"
+        }
+      },
+      "timestamp": 1781690554647
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690560087
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "применяет"
+      },
+      "timestamp": 1781690560434
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "2a48caaa-0d19-44aa-84b5-6ec2edfd5064",
+        "type": "edge",
+        "source": "8c83f76f-33c4-4b57-9aae-8a583fffce36",
+        "target": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "применяет"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690561361
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690570822
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690571310
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690571954
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Название"
+      },
+      "timestamp": 1781690575966
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690577191
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "8c812170-c620-4572-90bd-e327f9966558"
+        }
+      },
+      "timestamp": 1781690578337
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690589720
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "d4ff563d-00ee-48f7-8a97-f3b78980622d"
+        }
+      },
+      "timestamp": 1781690590537
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690596115
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "содержит"
+      },
+      "timestamp": 1781690596439
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "b4de42fa-626f-4f49-8105-354c5ed1e3b7",
+        "type": "edge",
+        "source": "8c812170-c620-4572-90bd-e327f9966558",
+        "target": "d4ff563d-00ee-48f7-8a97-f3b78980622d",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "содержит"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690597241
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690599714
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690600681
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690601755
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690601417
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "содержит"
+      },
+      "timestamp": 1781690602040
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690606924
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690608206
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "8c812170-c620-4572-90bd-e327f9966558"
+        }
+      },
+      "timestamp": 1781690607803
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "8fcbd51e-3be9-41df-9b83-d2c65c06d291"
+        }
+      },
+      "timestamp": 1781690610366
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "44431c73-3073-48a6-9a12-8e25a7e44bf9",
+        "type": "edge",
+        "source": "8c812170-c620-4572-90bd-e327f9966558",
+        "target": "8fcbd51e-3be9-41df-9b83-d2c65c06d291",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "содержит"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690616229
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8fcbd51e-3be9-41df-9b83-d2c65c06d291",
+        "position": {
+          "x": 445.2232706444838,
+          "y": -258.496004092586
+        }
+      },
+      "timestamp": 1781690619518
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "d4ff563d-00ee-48f7-8a97-f3b78980622d",
+        "position": {
+          "x": 250.74134234464384,
+          "y": -295.117235573061
+        }
+      },
+      "timestamp": 1781690620606
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690631672
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690632483
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690633202
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690638027
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1"
+        }
+      },
+      "timestamp": 1781690640990
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690645650
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "aa212b8b-ee02-4b65-a35a-7c35046cc3ea"
+        }
+      },
+      "timestamp": 1781690647788
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690651622
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "минимизирует"
+      },
+      "timestamp": 1781690651988
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "7e517a5f-150b-4651-af68-20a8f2f91897",
+        "type": "edge",
+        "source": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1",
+        "target": "aa212b8b-ee02-4b65-a35a-7c35046cc3ea",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "минимизирует"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690654484
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "aa212b8b-ee02-4b65-a35a-7c35046cc3ea",
+        "position": {
+          "x": -17.11935447472117,
+          "y": -375.0467670112894
+        }
+      },
+      "timestamp": 1781690658399
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690663545
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690664058
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "vertex"
+      },
+      "timestamp": 1781690664725
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690665405
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690665934
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690666803
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1"
+        }
+      },
+      "timestamp": 1781690668210
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690669918
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e"
+        }
+      },
+      "timestamp": 1781690673185
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690678005
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "задаётся через"
+      },
+      "timestamp": 1781690678310
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "bcbc8331-4964-4581-ab7d-ab7087b55a5e",
+        "type": "edge",
+        "source": "70af09a1-fc21-43ac-bd8e-3e0f443d73f1",
+        "target": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "задаётся через"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690685104
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+        "position": {
+          "x": -62.47169728358159,
+          "y": -140.11305856780874
+        }
+      },
+      "timestamp": 1781690687183
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+        "position": {
+          "x": -84.66548582845485,
+          "y": -139.10424999758715
+        }
+      },
+      "timestamp": 1781690687535
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+        "position": {
+          "x": -93.74476296044844,
+          "y": -140.11305856780874
+        }
+      },
+      "timestamp": 1781690687905
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+        "position": {
+          "x": -101.81523152222053,
+          "y": -149.19233569980227
+        }
+      },
+      "timestamp": 1781690688743
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a1d4c43c-3f58-466a-99f4-64657ffd2a2e",
+        "position": {
+          "x": -103.83284866266354,
+          "y": -151.20995284024534
+        }
+      },
+      "timestamp": 1781690688919
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690694896
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690695585
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690696286
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690699783
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "6aff7e18-af40-47ff-a429-39bde3093d0b"
+        }
+      },
+      "timestamp": 1781690702291
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690704392
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "132ec36f-346c-4689-a1c8-520015b63b7a"
+        }
+      },
+      "timestamp": 1781690707704
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690711915
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "вычисляет"
+      },
+      "timestamp": 1781690712223
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "46b20ac1-67ba-495e-abc6-41db38ea2031",
+        "type": "edge",
+        "source": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "target": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "вычисляет"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690713032
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "position": {
+          "x": 148.73298833413932,
+          "y": -338.496004092586
+        }
+      },
+      "timestamp": 1781690714571
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "position": {
+          "x": 568.3973535462881,
+          "y": -471.6587353618255
+        }
+      },
+      "timestamp": 1781690715821
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "position": {
+          "x": 564.3621192654019,
+          "y": -464.5970753702749
+        }
+      },
+      "timestamp": 1781690716009
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "position": {
+          "x": 564.3621192654019,
+          "y": -461.57064965961035
+        }
+      },
+      "timestamp": 1781690716210
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "position": {
+          "x": 560.3268849845159,
+          "y": -456.52660680850283
+        }
+      },
+      "timestamp": 1781690716499
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558"
+      },
+      "timestamp": 1781690727802
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558"
+      },
+      "timestamp": 1781690727802
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690728403
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690728404
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 82.65287109837453,
+          "y": -514.4755604608231
+        }
+      },
+      "timestamp": 1781690735605
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 129.05806532856417,
+          "y": -518.5107947417091
+        }
+      },
+      "timestamp": 1781690737748
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 325.77573652175886,
+          "y": -448.9030033964248
+        }
+      },
+      "timestamp": 1781690739034
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 310.6436079684362,
+          "y": -438.81491769420967
+        }
+      },
+      "timestamp": 1781690739355
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 286.4322022831199,
+          "y": -423.68278914088705
+        }
+      },
+      "timestamp": 1781690739619
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690746015
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690753992
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690754603
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690755968
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "132ec36f-346c-4689-a1c8-520015b63b7a"
+        }
+      },
+      "timestamp": 1781690757774
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690760214
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": null
+      },
+      "timestamp": 1781690776897
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690777862
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690778700
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "metavertex"
+      },
+      "timestamp": 1781690779626
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 239.28398365178407,
+          "y": 935.0543081245861
+        }
+      },
+      "timestamp": 1781690782490
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 196.30291407252943,
+          "y": 904.0679556372169
+        }
+      },
+      "timestamp": 1781690782942
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 174.3125994040735,
+          "y": 897.0710373336174
+        }
+      },
+      "timestamp": 1781690783343
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690788146
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "Переобучение"
+      },
+      "timestamp": 1781690788663
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "children": [
+            "132ec36f-346c-4689-a1c8-520015b63b7a"
+          ]
+        }
+      },
+      "timestamp": 1781690800275
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "children": [
+            "132ec36f-346c-4689-a1c8-520015b63b7a",
+            "64d3e1e0-ebcd-4072-ab1f-445636477eaf"
+          ]
+        }
+      },
+      "timestamp": 1781690808731
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "de97072d-5692-4ba3-ba41-c933bf44342c",
+        "type": "metavertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Переобучение"
+          }
+        },
+        "children": [
+          "132ec36f-346c-4689-a1c8-520015b63b7a",
+          "64d3e1e0-ebcd-4072-ab1f-445636477eaf"
+        ],
+        "parents": []
+      },
+      "timestamp": 1781690809409
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 507.0014150228973,
+          "y": -729.2839732814276
+        }
+      },
+      "timestamp": 1781690811014
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 77.89893141184189,
+          "y": 985.442548751902
+        }
+      },
+      "timestamp": 1781690812725
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 224.83421578743247,
+          "y": 839.5068241339695
+        }
+      },
+      "timestamp": 1781690813963
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 194.8474230577197,
+          "y": 845.504182679912
+        }
+      },
+      "timestamp": 1781690814585
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 193.8478633000627,
+          "y": 845.504182679912
+        }
+      },
+      "timestamp": 1781690814978
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 226.83333530274655,
+          "y": 832.50990583037
+        }
+      },
+      "timestamp": 1781690815741
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 222.83509627211816,
+          "y": 833.5094655880271
+        }
+      },
+      "timestamp": 1781690817356
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -118.30848377126065,
+          "y": -363.9007158326569
+        }
+      },
+      "timestamp": 1781690818888
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -166.7312951418932,
+          "y": -369.95356725398597
+        }
+      },
+      "timestamp": 1781690819526
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -167.74010371211475,
+          "y": -369.95356725398597
+        }
+      },
+      "timestamp": 1781690820339
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -153.61678372901355,
+          "y": -360.8742901219923
+        }
+      },
+      "timestamp": 1781690820624
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -158.66082658012112,
+          "y": -359.86548155177087
+        }
+      },
+      "timestamp": 1781690821033
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -161.68725229078564,
+          "y": -359.86548155177087
+        }
+      },
+      "timestamp": 1781690821228
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": 9.810204646871378,
+          "y": -523.2924699276557
+        }
+      },
+      "timestamp": 1781690822825
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": 29.986376051301608,
+          "y": -507.15153280411147
+        }
+      },
+      "timestamp": 1781690823169
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -190.94270082720934,
+          "y": -345.7421615686697
+        }
+      },
+      "timestamp": 1781690823941
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -179.84580655477274,
+          "y": -352.8038215602203
+        }
+      },
+      "timestamp": 1781690824499
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "91add943-2faf-40cd-9258-a3740e961919",
+        "position": {
+          "x": -176.81938084410817,
+          "y": -353.81263013044173
+        }
+      },
+      "timestamp": 1781690824769
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+        "position": {
+          "x": 6.14284181266255,
+          "y": -433.15616436908067
+        }
+      },
+      "timestamp": 1781690825912
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+        "position": {
+          "x": 5.134033242441043,
+          "y": -423.0680786668656
+        }
+      },
+      "timestamp": 1781690826344
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "a02888a6-0fea-44c4-b5f7-15f1cd5f4659",
+        "position": {
+          "x": 3.1164161019980297,
+          "y": -420.041652956201
+        }
+      },
+      "timestamp": 1781690826776
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 129.87603881001047,
+          "y": 806.5213521312861
+        }
+      },
+      "timestamp": 1781690828495
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 127.87691929469634,
+          "y": 803.5226728583149
+        }
+      },
+      "timestamp": 1781690828745
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 177.85490717754993,
+          "y": 784.5310374628306
+        }
+      },
+      "timestamp": 1781690829336
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 177.85490717754993,
+          "y": 777.5341191592311
+        }
+      },
+      "timestamp": 1781690829505
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 24.922264256017897,
+          "y": 947.4592779609333
+        }
+      },
+      "timestamp": 1781690830811
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 465.6402636438151,
+          "y": -10.003462713490059
+        }
+      },
+      "timestamp": 1781690833498
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 461.6050293629291,
+          "y": -10.003462713490059
+        }
+      },
+      "timestamp": 1781690833769
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 66.90377407761537,
+          "y": 767.5385215826602
+        }
+      },
+      "timestamp": 1781690836135
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690838662
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Название"
+      },
+      "timestamp": 1781690839457
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690840476
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690841293
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690845071
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690847326
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "132ec36f-346c-4689-a1c8-520015b63b7a"
+        }
+      },
+      "timestamp": 1781690846938
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "de97072d-5692-4ba3-ba41-c933bf44342c"
+        }
+      },
+      "timestamp": 1781690852308
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690859941
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "выявляет"
+      },
+      "timestamp": 1781690860627
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "6d69ee26-df6d-4e8c-9db4-c1d2afdb7e97",
+        "type": "edge",
+        "source": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "target": "de97072d-5692-4ba3-ba41-c933bf44342c",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "выявляет"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690863568
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 523.1423521464412,
+          "y": -40.26771982013525
+        }
+      },
+      "timestamp": 1781690865432
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 526.1687778571057,
+          "y": -43.2941455307998
+        }
+      },
+      "timestamp": 1781690865727
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1781690871778
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Тип"
+      },
+      "timestamp": 1781690872769
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Тип",
+        "value": "edge"
+      },
+      "timestamp": 1781690873670
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "source",
+        "label": "Источник"
+      },
+      "timestamp": 1781690875384
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "source": "de97072d-5692-4ba3-ba41-c933bf44342c"
+        }
+      },
+      "timestamp": 1781690878071
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "name": "target",
+        "label": "Цель"
+      },
+      "timestamp": 1781690878916
+    },
+    {
+      "name": "update-form",
+      "payload": {
+        "diff": {
+          "target": "64d3e1e0-ebcd-4072-ab1f-445636477eaf"
+        }
+      },
+      "timestamp": 1781690881331
+    },
+    {
+      "name": "focus-field",
+      "payload": {
+        "label": "Имя"
+      },
+      "timestamp": 1781690886974
+    },
+    {
+      "name": "update-field",
+      "payload": {
+        "label": "Имя",
+        "value": "устраняется через"
+      },
+      "timestamp": 1781690887233
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "43fab655-0ae9-4f85-bdcd-9b731cb32f17",
+        "type": "edge",
+        "source": "de97072d-5692-4ba3-ba41-c933bf44342c",
+        "target": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "directed": false,
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "устраняется через"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1781690889662
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 560.468269244637,
+          "y": -60.443891224565505
+        }
+      },
+      "timestamp": 1781690891376
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 493.8869036100174,
+          "y": -42.28533696057833
+        }
+      },
+      "timestamp": 1781690891844
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 499.9397550313464,
+          "y": -34.21486839880616
+        }
+      },
+      "timestamp": 1781690892513
+    },
+    {
+      "name": "zoom-graph",
+      "payload": {
+        "zoom": 1.0092528860766847
+      },
+      "timestamp": 1781690893844
+    },
+    {
+      "name": "zoom-graph",
+      "payload": {
+        "zoom": 0.9944890371547925
+      },
+      "timestamp": 1781690894216
+    },
+    {
+      "name": "zoom-graph",
+      "payload": {
+        "zoom": 0.9890084450210659
+      },
+      "timestamp": 1781690894334
+    },
+    {
+      "name": "zoom-graph",
+      "payload": {
+        "zoom": 0.9835580562269579
+      },
+      "timestamp": 1781690894584
+    },
+    {
+      "name": "zoom-graph",
+      "payload": {
+        "zoom": 0.9781377043229862
+      },
+      "timestamp": 1781690894698
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 340.73349156572476,
+          "y": -545.6385279435982
+        }
+      },
+      "timestamp": 1781690895781
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 329.4925821460863,
+          "y": -478.1930714257674
+        }
+      },
+      "timestamp": 1781690896288
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "8c812170-c620-4572-90bd-e327f9966558",
+        "position": {
+          "x": 314.16406930112464,
+          "y": -485.3463774200828
+        }
+      },
+      "timestamp": 1781690897604
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 505.1987626703925,
+          "y": -585.4198229804528
+        }
+      },
+      "timestamp": 1781690898767
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 524.614878940677,
+          "y": -591.5512281184372
+        }
+      },
+      "timestamp": 1781690900146
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 523.5929780843463,
+          "y": -582.3541204114603
+        }
+      },
+      "timestamp": 1781690900746
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 518.4834738026924,
+          "y": -577.2446161298064
+        }
+      },
+      "timestamp": 1781690900988
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 514.3958703773694,
+          "y": -568.0475084228295
+        }
+      },
+      "timestamp": 1781690901601
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 504.1768618140617,
+          "y": -548.6313921525449
+        }
+      },
+      "timestamp": 1781690901952
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "6aff7e18-af40-47ff-a429-39bde3093d0b",
+        "position": {
+          "x": 521.5491763716848,
+          "y": -588.4855255494448
+        }
+      },
+      "timestamp": 1781690902459
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "d4ff563d-00ee-48f7-8a97-f3b78980622d",
+        "position": {
+          "x": 295.6463387544108,
+          "y": -157.3512130653093
+        }
+      },
+      "timestamp": 1781690904097
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "d4ff563d-00ee-48f7-8a97-f3b78980622d",
+        "position": {
+          "x": 282.3616276221108,
+          "y": -151.21980792732478
+        }
+      },
+      "timestamp": 1781690904354
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 546.9471944225617,
+          "y": -53.63098466909082
+        }
+      },
+      "timestamp": 1781690906330
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 488.69884561170784,
+          "y": -87.35371292800612
+        }
+      },
+      "timestamp": 1781690907670
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 484.6112421863848,
+          "y": -77.13470436469854
+        }
+      },
+      "timestamp": 1781690908021
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "64d3e1e0-ebcd-4072-ab1f-445636477eaf",
+        "position": {
+          "x": 484.6112421863848,
+          "y": -66.91569580139084
+        }
+      },
+      "timestamp": 1781690908357
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "position": {
+          "x": 677.5747823544143,
+          "y": -138.4941436167518
+        }
+      },
+      "timestamp": 1781690909517
+    },
+    {
+      "name": "drag-graph-element",
+      "payload": {
+        "id": "132ec36f-346c-4689-a1c8-520015b63b7a",
+        "position": {
+          "x": 680.6404849234067,
+          "y": -174.26067358832876
+        }
+      },
+      "timestamp": 1781690909843
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690910773
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690910773
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e"
+      },
+      "timestamp": 1781690912115
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "268854b2-7cfa-495a-a9fb-1fdc546ad81e"
+      },
+      "timestamp": 1781690912115
+    },
+    {
+      "name": "select-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690913235
+    },
+    {
+      "name": "click-graph-element",
+      "payload": {
+        "id": "aa7970fd-ad17-42ff-b949-8a6d38b99edb"
+      },
+      "timestamp": 1781690913235
+    },
+    {
+      "name": "zoom-graph",
+      "payload": {
+        "zoom": 0.9727472237769652
+      },
+      "timestamp": 1781690915718
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": -35.78987897146585,
+          "y": 947.5658152490015
+        }
+      },
+      "timestamp": 1781690917806
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": 15.187668669044891,
+          "y": 894.5891480931766
+        }
+      },
+      "timestamp": 1781690920097
+    }
+  ]
+}
